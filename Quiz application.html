@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Application </title>
+    <link rel="stylesheet" href="Quiz application.css">
+</head>
+<body onload="startQuiz()">
+    
+    <div class="quizContainer">
+
+
+
+        <div class="header">
+       <h1>Frontend Quiz</h1>
+       <p>User:Tayyibah Umair</p>
+
+        </div>
+
+
+        <div class="body">
+            <h1 id="questionElement">1.HTML stands for?</h1>
+        
+        <div class="options">
+            <ul id="optionElement">
+                
+            </ul>
+
+        </div>
+
+        </div>
+
+
+        <div class="footer">
+            <p id="quizProgress">1/10</p>
+            <button disabled id="nextQuesBtn" onclick="nextQuestion()">Next</button>
+        </div>
+
+    </div>
+
+
+
+<div class="reportCardContainer">
+    <h1>Report Card</h1>
+    <p id="correctPara">Correct Answer :100</p>
+    <p id="wrongPara">Wrong Answer :100</p>
+    <p id="perPara">Grade: 100</p>
+</div>
+
+
+   
+    <script src="Quiz questions .js"> </script>
+</body>
+</html>
