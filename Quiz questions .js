@@ -109,7 +109,7 @@ function nextQuestion(){
         var per = (score / total) * 100
 
         correctPara.innerHTML = `Correct Answers: ${score}`
-        wrongPara.innerHTML = `Correct Answers: ${wrong}`
+        wrongPara.innerHTML = `Incorrect Answers: ${wrong}`
         perPara.innerHTML = `Percentage: ${per}%`
 
         reportCardContainer[0].style.display="block"
